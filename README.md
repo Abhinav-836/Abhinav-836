@@ -1,6 +1,6 @@
 ## Hi, I'm Abhinav Ashutosh
 
-Co-founder of **[Kavorin Tech](https://kavorin-tech.vercel.app)**, a five-person student team from Bhubaneswar that builds websites, web apps and AI tools that ship. B.Tech CSE (IoT & Cyber Security) at C. V. Raman Global University, class of 2028.
+Co-founder of **[Kavorin Tech](https://kavorin-tech.vercel.app)**, a five-person student team from Bhubaneswar that builds websites, web apps and AI tools, fintech and trading tools, quant systems that ship. B.Tech CSE (IoT & Cyber Security) at C. V. Raman Global University, class of 2028.
 
 I work across the stack: Python and FastAPI backends, PostgreSQL, Next.js and React frontends, and deployment.
 
