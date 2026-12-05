@@ -8,6 +8,7 @@ I work across the stack: Python and FastAPI backends, PostgreSQL, Next.js and Re
 
 | Project | What it does | Live |
 | --- | --- | --- |
+| [EarlyWarn](https://github.com/Abhinav-836/EarlyWarn) 🏆 | Winner, TCS Tech Day 2026: AI early warning that explains why a student is slipping | Runs locally ([setup](https://github.com/Abhinav-836/EarlyWarn#run-it)) |
 | [ContractIQ](https://github.com/Abhinav-836/contractiq) | AI contract review with approvals and built-in e-signature | [contractiq-ten.vercel.app](https://contractiq-ten.vercel.app) |
 | [CodeAtlas](https://github.com/Abhinav-836/CodeAtlas) | Finds leaked secrets, risky code and complexity hot spots in any repo | [code-atlas-nine.vercel.app](https://code-atlas-nine.vercel.app) |
 | Strategy Lab | Honest NSE backtesting with real Zerodha charges and skill-vs-luck checks | [strategy-lab-5nqm.vercel.app](https://strategy-lab-5nqm.vercel.app) |
